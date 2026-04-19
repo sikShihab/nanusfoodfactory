@@ -375,6 +375,3 @@ function HomePage() {
     </SiteLayout>
   );
 }
-
-// Local Phone import (avoid duplicate import at top)
-import { Phone } from "lucide-react";
