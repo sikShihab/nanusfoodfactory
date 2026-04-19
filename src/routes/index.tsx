@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Star, Clock, MapPin, Truck, UtensilsCrossed, ShieldCheck, Quote } from "lucide-react";
+import { Star, Clock, MapPin, Truck, UtensilsCrossed, ShieldCheck, Quote, Phone } from "lucide-react";
 import heroImg from "@/assets/hero-thali.jpg";
 import khichuriImg from "@/assets/dish-khichuri.jpg";
 import kalabhunaImg from "@/assets/dish-kalabhuna.jpg";
